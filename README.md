@@ -5,7 +5,8 @@ Mr.Wu 桌寵是一個 Windows Electron 透明桌面寵物。它會在桌面底�
 ## 安裝與啟動
 
 ```powershell
-cd C:\Users\User\Desktop\AIWORK\mrwu_pet
+git clone https://github.com/zaxardery8011-design/my-desktop-pet.git
+cd my-desktop-pet
 npm install
 npm start
 ```
