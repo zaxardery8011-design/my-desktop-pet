@@ -1,6 +1,8 @@
 # Mr.Wu 桌寵
 
 > **參考用，不再維護。**
+>
+> **Reference only, not maintained.**
 
 Mr.Wu 桌寵是一個 Windows Electron 透明桌面寵物。它會在桌面底部走動、停下、轉向、拖曳、點一下反應，並循環播放 `assets/animations.json` 登錄的 12 個 Pet Factory 動作。
 
