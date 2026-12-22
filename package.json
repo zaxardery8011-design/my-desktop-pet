@@ -4,7 +4,7 @@
   "description": "Mr. Wu Windows desktop pet v0.",
   "main": "main.js",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --win nsis --x64"
